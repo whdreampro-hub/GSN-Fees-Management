@@ -1,2 +1,8 @@
+# Local environment and secrets
 .env
-.env
+.env.*
+!.env.example
+
+# Local logs and operating-system files
+*.log
+.DS_Store
